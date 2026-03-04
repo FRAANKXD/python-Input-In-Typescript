@@ -1,0 +1,53 @@
+python input in Ts:
+
+
+The commands to prepare the ground:
+
+npm init -y (Automatically creates the configuration file).
+
+npm install prompt-sync (Instals the input library).
+
+npm install --save-dev @types/prompt-sync @types/node` (Explains to TypeScript what input is).
+
+2. The "B.O." Configuration (The error we fixed today)
+
+To avoid a "Module" error in your import, you must always open the package.json file and ensure this line is present:
+
+"type": "module",
+
+reference:
+
+{
+"type": "module",
+
+"dependencies": {
+
+"prompt-sync": "^4.2.0"
+
+},
+
+"devDependencies": {
+
+"@types/node": "^25.3.3",
+
+"@types/prompt-sync": "^4.2.3"
+
+}
+
+}
+
+in package.json in c:/user/package.json
+
+Enjoy the rest!
+
+At the top of the code:
+
+import promptSync from 'prompt-sync';
+
+const input = promptSync();
+
+To use:
+
+const nomeUsuario = input("What do people call you?");
+
+console.log(`hello ${username}`)
